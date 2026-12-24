@@ -1,8 +1,0 @@
-#!/bin/sh
-
-if [ "$#" -eq 0 ]; then
-    echo "Usage: ab2 <script.py> [arguments ...]" >&2
-    exit 2
-fi
-
-exec /usr/bin/python3 "$@"
