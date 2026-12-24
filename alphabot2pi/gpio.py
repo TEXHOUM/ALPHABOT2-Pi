@@ -34,10 +34,10 @@ class GPIOController:
         self.handle = None
 
 
-    def pinMode(self, pin: int, mode: str):
+    def pinMode(self, pin: int, mode: str, pull=None):
         current_mode = self.pin_modes.get(pin)
         # если опечатка - возвращаем ошибку и выходим
-        if mode not in ("INPUT", "OUTPUT"):
+        if mode not in ("INPUT", "OUTPUT", "INPUT_PULLUP", "INPUT_PULLDOWN"):
             raise ValueError(f"Unknown pin mode: {mode}")
 
         # если пин уже в этом режиме - выходим
@@ -58,6 +58,10 @@ class GPIOController:
             lgpio.gpio_claim_output(self.handle, pin)
         elif mode == "INPUT":
             lgpio.gpio_claim_input(self.handle, pin)
+        elif mode == "INPUT_PULLUP":
+            lgpio.gpio_claim_input(self.handle, pin, lgpio.SET_PULL_UP)
+        elif mode == "INPUT_PULLDOWN":
+            lgpio.gpio_claim_input(self.handle, pin, lgpio.SET_PULL_DOWN)
 
         self.pin_modes[pin] = mode  # записываем номер пина и режим
 
@@ -72,3 +76,6 @@ class GPIOController:
             self.active_pwm_pins.add(pin)
         else:
             self.active_pwm_pins.discard(pin)
+
+    def digitalRead(self, pin: int):
+        return lgpio.gpio_read(self.handle, pin)

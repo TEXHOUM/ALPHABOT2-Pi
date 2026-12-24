@@ -1,0 +1,22 @@
+Source: alphabot2pi
+Section: python
+Priority: optional
+Maintainer: TEXHOUM <ddtrobot@yahoo.com>
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-python
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://github.com/TEXHOUM/ALPHABOT2-Pi
+
+Package: python3-alphabot2pi
+Architecture: all
+Depends:
+ ${misc:Depends},
+ ${python3:Depends},
+ python3,
+ python3-lgpio
+Description: Python library for Waveshare AlphaBot 2
+ Python library for controlling the Waveshare AlphaBot 2 robot.
+ Provides the alphabot2pi Python module and the ab2 script
+ launcher.

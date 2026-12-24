@@ -1,0 +1,7 @@
+6271c12e8789b4fca6780d8a1f485535  usr/bin/ab2
+6a679ed6a66d8e499521c33220da5a44  usr/lib/python3/dist-packages/alphabot2pi/__init__.py
+442c77e43e4c8804889378be5ddde763  usr/lib/python3/dist-packages/alphabot2pi/gpio.py
+8c4aaa598e832c4800c1f564fd8a4044  usr/lib/python3/dist-packages/alphabot2pi/motors.py
+d950583ccb8d3f3ae49a30b9f652a7ae  usr/lib/python3/dist-packages/alphabot2pi/robot.py
+ef60e483f80413a1a5aaa75c7b5a7280  usr/lib/python3/dist-packages/alphabot2pi/sensors.py
+e25240fd54e0eedd28dddcc4d8c8a60a  usr/share/doc/python3-alphabot2pi/changelog.Debian.gz
