@@ -1,30 +1,29 @@
-from alphabot2pi import Alphabot
-from time import sleep
+from alphabot2pi import Alphabot, delay
 
 bot = Alphabot()
 
 print("go forward")
-bot.go(20)
-sleep(1)
+bot.start(20)
+delay(1000)
 bot.stop()
-sleep(1)
+delay(1000)
 
 print("go backward")
-bot.go(-20)
-sleep(1)
+bot.start(-20)
+delay(1000)
 bot.stop()
-sleep(1)
+delay(1000)
 
 print("turn right")
 bot.rotate(-20)
-sleep(1)
+delay(1000)
 bot.stop()
-sleep(1)
+delay(1000)
 
 print("turn left")
 bot.rotate(20)
-sleep(1)
+delay(1000)
 bot.stop()
-sleep(1)
+delay(1000)
 
 bot.close()

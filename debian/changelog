@@ -1,5 +1,5 @@
-alphabot2pi (0.2.0-3) bookworm; urgency=medium
+alphabot2pi (0.3.0-1) bookworm; urgency=medium
 
-  * Added IR
+  * Added delay
 
- -- TEXHOUM <ddtrobot@yahoo.com>  Sun, 25 Dec 2026 01:24:00 +1000
+ -- TEXHOUM <ddtrobot@yahoo.com>  Sun, 26 Dec 2026 01:24:00 +1000

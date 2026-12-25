@@ -2,6 +2,8 @@ import atexit
 from alphabot2pi.gpio import GPIOController
 from alphabot2pi.motors import Motor
 from alphabot2pi.sensors import IR_front
+from time import sleep
+
 
 LEFT_IN1 = 13
 LEFT_IN2 = 12
@@ -15,6 +17,10 @@ RIGHT_EN = 26
 # датчики препятствий спереди
 IR_FRONT_LEFT_DATA = 16
 IR_FRONT_RIGHT_DATA = 19
+
+def delay(milliseconds: int):
+    seconds: float = milliseconds / 1000.0
+    sleep(seconds)
 
 class Alphabot:
     def __init__(self):
@@ -39,7 +45,7 @@ class Alphabot:
         finally:
             self.gpio.close()
 
-    def go(self, speed: int):
+    def start(self, speed: int):
         self.motor1.start(speed)
         self.motor2.start(speed)
 
@@ -47,6 +53,8 @@ class Alphabot:
         self.motor1.stop()
         self.motor2.stop()
 
+    # положительное направление - направо
     def rotate(self, speed: int):
-            self.motor1.start(speed)
-            self.motor2.start(-speed)
+        self.motor1.start(speed)
+        self.motor2.start(-speed)
+

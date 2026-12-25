@@ -27,14 +27,13 @@ class GPIOController:
             lgpio.gpio_free(self.handle, pin)
 
         lgpio.gpiochip_close(self.handle)  # This closes a gpiochip device.
-        self.handle = None
         # очищаем списки чтобы избежать ошибок если в одной программе закроют и откроют контроллер
         self.active_pwm_pins.clear()
         self.pin_modes.clear()
         self.handle = None
 
 
-    def pinMode(self, pin: int, mode: str, pull=None):
+    def pinMode(self, pin: int, mode: str):
         current_mode = self.pin_modes.get(pin)
         # если опечатка - возвращаем ошибку и выходим
         if mode not in ("INPUT", "OUTPUT", "INPUT_PULLUP", "INPUT_PULLDOWN"):
