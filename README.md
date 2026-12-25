@@ -1,6 +1,6 @@
 # Библиотека для управления роботом Waveshare AlphaBot 2 на Raspberry Pi
 
-Данная библиотека предоставляет единый интерфейс для управления роботом Waveshare AlphaBot 2, с Raspberry Pi.
+Данная библиотека предоставляет единый интерфейс для управления роботом Waveshare AlphaBot 2 с Raspberry Pi.
 
 ## Установка и запуск на Raspberry Pi
 
